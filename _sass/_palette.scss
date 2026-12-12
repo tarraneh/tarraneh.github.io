@@ -118,3 +118,20 @@ h1, h2 {
 
 // Cool steel ring around the photo in dark mode
 [data-bs-theme="dark"] .profile-card .profile-photo { box-shadow: 0 0 0 3px #91aec1; }
+
+// ---------- Footer with a background image ----------
+.site-footer {
+  // The dark layer keeps the text readable on top of the photo
+  background:
+    linear-gradient(rgba(10, 20, 16, 0.65), rgba(10, 20, 16, 0.65)),
+    url('../images/footer.JPG') center 50% / cover no-repeat;
+  border-top: none;
+
+  .footer-heading { color: #bfd7ea; }
+  p, a { color: #f0f4f7; }
+  a:hover { color: #ffffff; text-decoration: underline; }
+  .footer-copyright {
+    color: rgba(240, 244, 247, 0.75);
+    border-top-color: rgba(255, 255, 255, 0.2);
+  }
+}
