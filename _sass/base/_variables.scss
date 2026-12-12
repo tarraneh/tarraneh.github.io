@@ -12,18 +12,18 @@
   --accent-light: color-mix(in srgb, var(--accent-base) 8%, transparent);
   --on-accent: #ffffff;           // text placed on a solid accent background
 
-  // Light mode — warm parchment tones
-  --bg-primary: #f8f6f1;
-  --bg-secondary: #f0ece4;
+  // Light mode — alabaster / ink
+  --bg-primary: #f4f5f2;        // slightly lighter alabaster for the page
+  --bg-secondary: #e0e1dd;      // alabaster grey
   --bg-card: #ffffff;
-  --text-primary: #2c2a25;
-  --text-secondary: #5c5850;
-  --text-muted: #6f6a61;
-  --border-color: #e2ded6;
-  --shadow-sm: 0 1px 3px rgba(44, 42, 37, 0.06);
-  --shadow-md: 0 4px 12px rgba(44, 42, 37, 0.08);
-  --shadow-lg: 0 8px 24px rgba(44, 42, 37, 0.1);
-  --shadow-navbar: 0 1px 4px rgba(44, 42, 37, 0.1);
+  --text-primary: #0d1b2a;      // ink black
+  --text-secondary: #1b263b;    // prussian blue
+  --text-muted: #5a6b80;        // darker dusty denim (readable on light bg)
+  --border-color: #cfd4da;
+  --shadow-sm: 0 1px 3px rgba(13, 27, 42, 0.06);
+  --shadow-md: 0 4px 12px rgba(13, 27, 42, 0.08);
+  --shadow-lg: 0 8px 24px rgba(13, 27, 42, 0.1);
+  --shadow-navbar: 0 1px 4px rgba(13, 27, 42, 0.1);
 
   // Layout
   --container-max: 1100px;
@@ -61,13 +61,13 @@
   --accent-light: color-mix(in srgb, var(--accent-base) 14%, transparent);
   --on-accent: #1c1b18;
 
-  --bg-primary: #1c1b18;
-  --bg-secondary: #262520;
-  --bg-card: #2a2924;
-  --text-primary: #e8e4dc;
-  --text-secondary: #b5b0a5;
-  --text-muted: #9a958a;
-  --border-color: #3d3a33;
+  --bg-primary: #0d1b2a;        // ink black
+  --bg-secondary: #142033;
+  --bg-card: #1b263b;           // prussian blue
+  --text-primary: #e0e1dd;      // alabaster grey
+  --text-secondary: #a9b6c6;    // light dusty denim
+  --text-muted: #8fa1b8;
+  --border-color: #415a77;      // dusk blue
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
