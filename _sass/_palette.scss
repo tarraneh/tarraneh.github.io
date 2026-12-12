@@ -1,166 +1,120 @@
 // =============================================================
-// Palette override — Ink / Prussian / Dusk / Denim / Alabaster
-// Loaded last from assets/main.scss, so everything here wins.
-// Delete this file and its @import line to go back to the original look.
+// Palette override — Pale sky / Cool steel / Air force blue / Sea green / Dark spruce
+// A flat, warm style: light navbar, no gradients, soft tinted chips.
+// Loaded last from assets/main.scss. Change the colors below to tweak it.
 // =============================================================
 
-$ink-black:      #0d1b2a;
-$prussian-blue:  #1b263b;
-$dusk-blue:      #415a77;
-$dusty-denim:    #778da9;
-$alabaster-grey: #e0e1dd;
+// ---------- Light mode colors ----------
+$bg:        #f5f8fb;    // page
+$bg-alt:    #e6eef5;   // footer, code blocks
+$card:      #ffffff;
+$text:      #15221c;
+$text-2:    #2f4038;
+$muted:     #4f6470;
+$border:    #d5e2ec;
+$accent:    #087a4c;   // links, buttons
+$accent-hv: #004f2d;
+$chip-bg:   #bfd7ea;
+$chip-tx:   #004f2d;
+$highlight: #508ca4;   // heading underline, active menu item
 
-$denim-light:    #a9b6c6;   // lighter denim, readable on dark backgrounds
-$denim-dark:     #5a6b80;   // darker denim, readable on light backgrounds
+// ---------- Dark mode colors ----------
+$d-bg:      #0e1915;
+$d-bg-alt:  #0a1310;
+$d-card:    #16241f;
+$d-text:    #e8f0f5;
+$d-text-2:  #c5d4de;
+$d-muted:   #91aec1;
+$d-border:  #263a33;
+$d-accent:  #6fd0a3;
+$d-acc-hv:  #9fe0c1;
+$d-chip-bg: rgba(191, 215, 234, 0.14);
+$d-chip-tx: #bfd7ea;
 
-// ---------- Design tokens ----------
 :root {
-  --accent-base: #{$dusk-blue};
-
-  --bg-primary: #eceee9;          // soft alabaster page
-  --bg-secondary: #{$alabaster-grey};
-  --bg-card: #ffffff;
-  --text-primary: #{$ink-black};
-  --text-secondary: #{$prussian-blue};
-  --text-muted: #{$denim-dark};
-  --border-color: #cdd3da;
-  --shadow-sm: 0 1px 3px rgba(13, 27, 42, 0.08);
-  --shadow-md: 0 4px 14px rgba(13, 27, 42, 0.10);
-  --shadow-lg: 0 10px 28px rgba(13, 27, 42, 0.14);
-  --shadow-navbar: 0 2px 10px rgba(13, 27, 42, 0.35);
-
-  --palette-gradient: linear-gradient(135deg, #{$ink-black}, #{$prussian-blue}, #{$dusk-blue}, #{$dusty-denim});
+  --accent: #{$accent};
+  --accent-hover: #{$accent-hv};
+  --accent-light: #{$chip-bg};
+  --on-accent: #ffffff;
+  --bg-primary: #{$bg};
+  --bg-secondary: #{$bg-alt};
+  --bg-card: #{$card};
+  --text-primary: #{$text};
+  --text-secondary: #{$text-2};
+  --text-muted: #{$muted};
+  --border-color: #{$border};
+  --shadow-sm: none;
+  --shadow-md: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 2px 6px rgba(0, 0, 0, 0.06);
+  --shadow-navbar: 0 1px 0 #{$border};
 }
 
 [data-bs-theme="dark"] {
-  --bg-primary: #{$ink-black};
-  --bg-secondary: #142033;
-  --bg-card: #{$prussian-blue};
-  --text-primary: #{$alabaster-grey};
-  --text-secondary: #{$denim-light};
-  --text-muted: #8fa1b8;
-  --border-color: #2c3d55;
+  --accent: #{$d-accent};
+  --accent-hover: #{$d-acc-hv};
+  --accent-light: #{$d-chip-bg};
+  --on-accent: #{$d-bg};
+  --bg-primary: #{$d-bg};
+  --bg-secondary: #{$d-bg-alt};
+  --bg-card: #{$d-card};
+  --text-primary: #{$d-text};
+  --text-secondary: #{$d-text-2};
+  --text-muted: #{$d-muted};
+  --border-color: #{$d-border};
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-navbar: 0 1px 0 #{$d-border};
 }
 
-// ---------- Navbar: solid Prussian blue in both modes ----------
+// ---------- Navbar: same color as the page, thin rule underneath ----------
 body .navbar.navbar {
-  background-color: $prussian-blue !important;
-  border-bottom: 3px solid $dusk-blue;
+  background-color: var(--bg-primary) !important;
+  border-bottom: 1px solid var(--border-color);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
-[data-bs-theme="dark"] body .navbar.navbar {
-  background-color: #08121e !important;
+.navbar .nav-link.active::after {
+  background-color: $highlight;
+  height: 3px;
 }
 
-.navbar {
-  .navbar-brand { color: $alabaster-grey !important; }
-
-  .nav-link {
-    color: #c3ccd7 !important;
-    &:hover {
-      color: #ffffff !important;
-      background-color: rgba(224, 225, 221, 0.10);
-    }
-    &.active {
-      color: #ffffff !important;
-      &::after { background-color: $dusty-denim; height: 3px; }
-    }
-  }
-
-  .search-toggle,
-  .dark-mode-toggle,
-  .navbar-toggler {
-    color: $alabaster-grey;
-    border-color: rgba(224, 225, 221, 0.35);
-    &:hover {
-      color: #ffffff;
-      border-color: $dusty-denim;
-      background-color: rgba(224, 225, 221, 0.10);
-    }
-  }
-
-  .navbar-toggler-icon { filter: invert(1); }
-
-  @media (max-width: 767px) {
-    .navbar-collapse,
-    .d-flex.align-items-center { border-top-color: rgba(224, 225, 221, 0.2); }
-    .nav-link.active { background-color: rgba(224, 225, 221, 0.12); }
-  }
-}
-
-// ---------- Headings: Prussian titles with a gradient underline ----------
+// ---------- Headings: short solid underline ----------
 h1, h2 {
-  &::after {
-    width: 3rem;
-    height: 3px;
-    background: linear-gradient(90deg, $dusk-blue, $dusty-denim);
-  }
-}
-h1, h2, h3 { color: $prussian-blue; }
-[data-bs-theme="dark"] {
-  h1, h2, h3 { color: $alabaster-grey; }
+  &::after { background-color: $highlight; height: 3px; width: 2.5rem; }
 }
 
-// ---------- Profile card: gradient header band behind the photo ----------
+// ---------- Profile card: plain, no decorative band ----------
 .profile-card {
   background: var(--bg-card);
-  border-color: var(--border-color);
-
-  &::before {
-    height: 96px;
-    background: var(--palette-gradient);
-  }
-
-  .profile-photo {
-    position: relative;
-    z-index: 1;
-    border-color: var(--bg-card);
-    box-shadow: 0 6px 18px rgba(13, 27, 42, 0.35);
-  }
+  box-shadow: none;
+  &::before { display: none; }
+  .profile-photo { box-shadow: 0 0 0 3px #{$highlight}; }
 }
 
-// ---------- Cards: Dusk-blue top edge ----------
+// ---------- Cards: flat ----------
 .section-card,
 .card-academic {
-  border-top: 3px solid $dusk-blue;
+  box-shadow: none;
 }
 
-// ---------- Chips: solid Dusk blue ----------
+// ---------- Chips: soft tint, no outline ----------
 .chip {
-  background-color: $dusk-blue;
-  color: #ffffff;
-  border-color: $dusk-blue;
+  background-color: $chip-bg;
+  color: $chip-tx;
+  border-color: transparent;
+  &:hover { background-color: $accent; color: #ffffff; border-color: transparent; }
 }
 [data-bs-theme="dark"] .chip {
-  background-color: rgba(119, 141, 169, 0.18);
-  color: $alabaster-grey;
-  border-color: $dusty-denim;
+  background-color: $d-chip-bg;
+  color: $d-chip-tx;
+  &:hover { background-color: $d-accent; color: $d-bg; }
 }
 
-// ---------- Footer: Ink black in both modes ----------
+// ---------- Footer: a shade off the page, not black ----------
 .site-footer {
-  background-color: $ink-black;
-  border-top: 4px solid $dusk-blue;
-
-  .footer-heading { color: $dusty-denim; }
-  p, a { color: #c3ccd7; }
-  a:hover { color: #ffffff; }
-  .footer-copyright {
-    color: $denim-light;
-    border-top-color: rgba(224, 225, 221, 0.15);
-  }
-}
-[data-bs-theme="dark"] .site-footer {
-  background-color: #08121e;
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
 }
 
-
-// ---------- Title font ----------
-$title-font: 'Playfair Display', Georgia, serif;
-
-.home-hero,          // big name on the home page
-.navbar-brand {      // site name in the navbar
-  font-family: $title-font !important;
-  letter-spacing: 0;
-}
+// Cool steel ring around the photo in dark mode
+[data-bs-theme="dark"] .profile-card .profile-photo { box-shadow: 0 0 0 3px #91aec1; }
