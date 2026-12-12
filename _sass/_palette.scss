@@ -164,3 +164,6 @@ $title-font: 'Playfair Display', Georgia, serif;
   font-family: $title-font !important;
   letter-spacing: 0;
 }
+
+<link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin-normal-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/dm-sans-latin-normal-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
