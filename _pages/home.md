@@ -16,18 +16,18 @@ These days, I'm especially interested in understanding FRB progenitors through s
 <div class="home-gallery" markdown="0" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); margin: var(--space-8) 0;">
   <figure style="margin: 0;">
     <img src="{{ '/images/home-1.png' | relative_url }}" 
-         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); display: block;" loading="lazy">
-    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">Caption 1</figcaption>
+         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center top; border-radius: var(--radius-lg); display: block;" loading="lazy">
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">NOEMA</figcaption>
   </figure>
   <figure style="margin: 0;">
     <img src="{{ '/images/home-2.png' | relative_url }}" 
          style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); display: block;" loading="lazy">
-    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">Caption 2</figcaption>
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">CHIME</figcaption>
   </figure>
   <figure style="margin: 0;">
     <img src="{{ '/images/home-3.jpg' | relative_url }}" 
-         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); display: block;" loading="lazy">
-    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">Caption 3</figcaption>
+         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center top; border-radius: var(--radius-lg); display: block;" loading="lazy">
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">VLA</figcaption>
   </figure>
 </div>
 
