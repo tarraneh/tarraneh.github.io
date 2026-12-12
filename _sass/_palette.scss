@@ -154,3 +154,13 @@ h1, h2, h3 { color: $prussian-blue; }
 [data-bs-theme="dark"] .site-footer {
   background-color: #08121e;
 }
+
+
+// ---------- Title font ----------
+$title-font: 'Playfair Display', Georgia, serif;
+
+.home-hero,          // big name on the home page
+.navbar-brand {      // site name in the navbar
+  font-family: $title-font !important;
+  letter-spacing: 0;
+}
