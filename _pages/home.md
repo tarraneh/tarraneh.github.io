@@ -13,6 +13,23 @@ permalink: /
 
 These days, I'm especially interested in understanding FRB progenitors through studies of their host galaxies and persistent radio counterparts, and thinking about millimeter transient detection with next generation CMB surveys.
 
+<div class="home-gallery" markdown="0" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); margin: var(--space-8) 0;">
+  <figure style="margin: 0;">
+    <img src="{{ '/images/home-1.jpg' | relative_url }}" alt="Describe image 1"
+         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); display: block;" loading="lazy">
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">Caption 1</figcaption>
+  </figure>
+  <figure style="margin: 0;">
+    <img src="{{ '/images/home-2.jpg' | relative_url }}" alt="Describe image 2"
+         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); display: block;" loading="lazy">
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">Caption 2</figcaption>
+  </figure>
+  <figure style="margin: 0;">
+    <img src="{{ '/images/home-3.jpg' | relative_url }}" alt="Describe image 3"
+         style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); display: block;" loading="lazy">
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">Caption 3</figcaption>
+  </figure>
+</div>
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
 {% if selected contains "pub-entry" %}
