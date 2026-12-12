@@ -3,9 +3,9 @@
 # Each entry needs: date, headline
 
 - date: 11 December, 2026
-  headline: "ALMA's WSU Band 6 <a href="https://public.nrao.edu/news/nsf-nraos-next-generation-alma-band-6-receiver-achieves-first-light/">achieves first light</a>"
+  headline: "ALMA's WSU Band 6 <a href='https://public.nrao.edu/news/nsf-nraos-next-generation-alma-band-6-receiver-achieves-first-light/''>achieves first light</a>"
 
 
 - date: 1 November, 2026
-  headline: "Registration opens for <a href="https://indico.ict.inaf.it/event/3672/overview">FRB2027</a> in Rome"
+  headline: "Registration opens for <a href='https://indico.ict.inaf.it/event/3672/overview'>FRB2027</a> in Rome"
 
