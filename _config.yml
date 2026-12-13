@@ -14,7 +14,7 @@ links:
   google_scholar: ""
   github: "https://github.com/etarraneh"
   researchgate: ""
-  orcid: ""
+  orcid: "https://orcid.org/0000-0003-0307-9984"
   twitter: ""
   linkedin: "https://www.linkedin.com/in/tarraneh-eftekhari/"
   cv: "papers/eftekhari_cv_2026.pdf"  # e.g., "papers/eftekhari_cv_2026.pdf"
@@ -50,7 +50,11 @@ nav_pages:
   - name: about
   - name: publications
   - name: research
+  - name: photos
+  - name: links 
+    label: Useful Links
   - name: blog
+
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)
