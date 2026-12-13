@@ -51,9 +51,10 @@ nav_pages:
   - name: publications
   - name: research
   - name: photos
+  - name: blog
   - name: links 
     label: Useful Links
-  - name: blog
+
 
 
 # ============================================================
