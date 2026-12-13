@@ -26,6 +26,11 @@ permalink: /about/
 {% endfor %}
 </ul>
 {% endif %}
+
+<p>I received a Bachelor's Degree in Astrophysics from the University of New Mexico in 2015, and my PhD in Astronomy and Astrophysics from Harvard in 2021. I subsequently held a CIERA Postdoctoral Fellowship and a NASA Einstein Fellowship at Northwestern University between 2021 and 2025. I served as Assistant Director of the Center for Interdisciplinary Exploration and Research in Astrophysics (CIERA) from 2025-2026. In 2026, I joined the National Radio Astronomy Observatory as an Associate Scientist for the North American ALMA Science Center (NAASC). </p>
+
+<p>I’m a desert dweller at heart, hailing from the enchanted mountains of Northern New Mexico. In my time off, I enjoy hiking, karate, and delving into Tolkien lore. </p>
+
 <p style="margin-top: var(--space-4);">Click <a href="{{ '/papers/eftekhari_cv_2026.pdf' | relative_url }}" target="_blank">here</a> for a pdf version of my CV (last updated December 2026).</p>
 </div>
 </div>
