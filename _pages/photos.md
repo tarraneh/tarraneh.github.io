@@ -134,6 +134,9 @@ gallery:
   var items = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
   var box = document.getElementById('lightbox');
   if (!items.length || !box) return;
+  // The page content sits inside an animated wrapper, which would trap a
+  // full-screen overlay inside it. Moving the viewer to <body> avoids that.
+  document.body.appendChild(box);
   var img = box.querySelector('.lb-img');
   var text = box.querySelector('.lb-text');
   var count = box.querySelector('.lb-count');
