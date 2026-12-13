@@ -11,6 +11,8 @@ permalink: /links/
 <b>General</b><br>
 <a href="https://www.legacysurvey.org/viewer#NGC%206247" target="_blank">Legacy Sky Viewer</a><br>
 <a href="https://fallingstar-data.com/forcedphot/" target="_blank">ATLAS Forced Photometry</a><br>
+<a href="https://ps1images.stsci.edu/cgi-bin/ps1cutouts" target="_blank">PanSTARRS-1 Image Cutouts</a><br>
+<a href="https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-scan?submit=Select&projshort=WISE" target="_blank">WISE Source Catalog</a><br>
 <a href="https://automeris.io/" target="_blank">WebPlotDigitizer</a>
 
 
