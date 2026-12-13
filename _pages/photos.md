@@ -12,15 +12,9 @@ gallery:
     photos:
       - file: noema-1.png
       - file: noema-2.png
-      - file: noema-3.png
       - file: noema-4.png
-      - file: noema-5.png
-      - file: noema-6.png
-      - file: noema-7.png
       - file: noema-8.png
       - file: noema-9.png
-      - file: noema-10.png
-      - file: noema-11.png
       - file: noema-12.png
       - file: noema-13.png
       - file: noema-14.png
