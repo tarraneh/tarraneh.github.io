@@ -28,7 +28,7 @@ gallery:
         caption: "Group outing"
 ---
 
-# Gallery
+
 
 <div class="photo-gallery" markdown="0">
 {% for group in page.gallery %}

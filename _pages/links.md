@@ -4,7 +4,7 @@ layout: page
 permalink: /links/
 ---
 
-# Blog
+# Useful Links
 
 <div class="section-card" markdown="0">
 <b>Radio Astronomy</b>
