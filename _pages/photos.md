@@ -1,7 +1,7 @@
 ---
-title: "Gallery"
+title: "Photos"
 layout: page
-permalink: /gallery/
+permalink: /photos/
 
 # ------------------------------------------------------------
 # Add sections and photos here. Photos go in images/gallery/.
