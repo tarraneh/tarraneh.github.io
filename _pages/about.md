@@ -36,6 +36,18 @@ permalink: /about/
 </div>
 </div>
 
+<div class="about-gallery" markdown="0" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); margin: var(--space-6) 0;">
+<figure style="margin: 0;">
+<img src="{{ '/images/about-2.png' | relative_url }}" style="width: 100%; height: auto; border-radius: var(--radius-lg); display: block;" loading="lazy">
+</figure>
+<figure style="margin: 0;">
+<img src="{{ '/images/about-1.png' | relative_url }}" style="width: 100%; height: auto; border-radius: var(--radius-lg); display: block;" loading="lazy">
+</figure>
+<figure style="margin: 0;">
+<img src="{{ '/images/about-3.JPG' | relative_url }}"  style="width: 100%; height: auto; border-radius: var(--radius-lg); display: block;" loading="lazy">
+</figure>
+</div>
+
 {% if site.data.grants %}
 <div class="section-card">
 <h3>Grants</h3>
