@@ -26,7 +26,7 @@ permalink: /about/
 {% endfor %}
 </ul>
 {% endif %}
-<p style="margin-top: var(--space-4);"><a href="{{ '/papers/eftekhari_cv_2026.pdf' | relative_url }}" target="_blank">Click here for a pdf version of my CV (last updated August 2026).</a></p>
+<p style="margin-top: var(--space-4);">Click <a href="{{ '/papers/eftekhari_cv_2026.pdf' | relative_url }}" target="_blank">here</a>a> for a pdf version of my CV (last updated December 2026).</a></p>
 </div>
 </div>
 </div>
