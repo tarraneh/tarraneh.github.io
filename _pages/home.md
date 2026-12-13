@@ -25,9 +25,9 @@ These days, I'm especially interested in understanding FRB progenitors through s
     <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">CHIME</figcaption>
   </figure>
   <figure style="margin: 0;">
-    <img src="{{ '/images/home-3.jpg' | relative_url }}" 
+    <img src="{{ '/images/home-3.JPG' | relative_url }}" 
          style="width: 100%; height: auto; border-radius: var(--radius-lg); display: block;" loading="lazy">
-    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">VLA</figcaption>
+    <figcaption style="font-size: 0.8125rem; color: var(--text-muted); margin-top: var(--space-2);">ATCA</figcaption>
   </figure>
 </div>
 
