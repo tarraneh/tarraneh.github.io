@@ -8,15 +8,24 @@ permalink: /photos/
 # caption is optional. Sections appear in the order listed.
 # ------------------------------------------------------------
 gallery:
-  - section: "Very Large Array (VLA)"
+  - section: "NOEMA (NOrthern Extended Millimeter Array)"
     photos:
-      - file: alma-1.jpg
-        caption: "ALMA on the Chajnantor Plateau"
-      - file: vla-1.jpg
-        caption: "The Very Large Array"
-      - file: observatory-3.jpg
+      - file: noema-1.png
+      - file: noema-2.png
+      - file: noema-3.png
+      - file: noema-4.png
+      - file: noema-5.png
+      - file: noema-6.png
+      - file: noema-7.png
+      - file: noema-8.png
+      - file: noema-9.png
+      - file: noema-10.png
+      - file: noema-11.png
+      - file: noema-12.png
+      - file: noema-13.png
+      - file: noema-14.png
 
-  - section: "NOEMA"
+  - section: "VLA (Very large Array)"
     photos:
       - file: talk-1.jpg
         caption: "AAS 247"
