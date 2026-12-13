@@ -32,7 +32,9 @@ permalink: /about/
 <p>I’m a desert dweller at heart, hailing from the enchanted mountains of Northern New Mexico. In my time off, I enjoy hiking, karate, and delving into Tolkien lore. </p>
 
 <p style="margin-top: var(--space-4);">Click <a href="{{ '/papers/eftekhari_cv_2026.pdf' | relative_url }}" target="_blank">here</a> for a pdf version of my CV (last updated December 2026).</p>
-
+</div>
+</div>
+</div>
 
 <div class="about-gallery" markdown="0" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); margin: var(--space-6) 0;">
 <figure style="margin: 0;">
@@ -45,12 +47,6 @@ permalink: /about/
 <img src="{{ '/images/about-3.JPG' | relative_url }}"  style="width: 100%; height: auto; border-radius: var(--radius-lg); display: block;" loading="lazy">
 </figure>
 </div>
-
-</div>
-</div>
-</div>
-
-
 
 {% if site.data.grants %}
 <div class="section-card">
