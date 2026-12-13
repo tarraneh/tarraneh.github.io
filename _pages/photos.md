@@ -44,15 +44,6 @@ gallery:
 {% endfor %}
 </div>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-  <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
-  <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">&#8249;</button>
-  <figure class="lb-figure">
-    <img class="lb-img" src="" alt="">
-    <figcaption class="lb-caption"><span class="lb-text"></span> <span class="lb-count"></span></figcaption>
-  </figure>
-  <button class="lb-btn lb-next" type="button" aria-label="Next photo">&#8250;</button>
-</div>
 
 <style>
 .photo-gallery h2 { margin-top: var(--space-10); }
@@ -129,13 +120,26 @@ gallery:
 }
 </style>
 
+
 <script>
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
-  var box = document.getElementById('lightbox');
-  if (!items.length || !box) return;
-  // The page content sits inside an animated wrapper, which would trap a
-  // full-screen overlay inside it. Moving the viewer to <body> avoids that.
+  if (!items.length) return;
+
+  // Build the photo viewer here (not in the page's HTML) so Jekyll's
+  // Markdown processor can't alter it, and attach it straight to <body>.
+  var box = document.createElement('div');
+  box.className = 'lightbox';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-label', 'Photo viewer');
+  box.hidden = true;
+  box.innerHTML =
+    '<button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>' +
+    '<button class="lb-btn lb-prev" type="button" aria-label="Previous photo">&#8249;</button>' +
+    '<figure class="lb-figure"><img class="lb-img" alt="">' +
+    '<figcaption class="lb-caption"><span class="lb-text"></span> <span class="lb-count"></span></figcaption></figure>' +
+    '<button class="lb-btn lb-next" type="button" aria-label="Next photo">&#8250;</button>';
   document.body.appendChild(box);
   var img = box.querySelector('.lb-img');
   var text = box.querySelector('.lb-text');
@@ -165,7 +169,7 @@ gallery:
   }
   function close() {
     box.hidden = true;
-    img.src = '';
+    img.removeAttribute('src');
     document.body.style.overflow = '';
     if (lastFocus) lastFocus.focus();
   }
