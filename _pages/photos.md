@@ -27,14 +27,11 @@ gallery:
 
   - section: "VLA (Very large Array)"
     photos:
-      - file: talk-1.jpg
-        caption: "AAS 247"
-      - file: talk-2.jpg
+
 
   - section: "CHIME"
     photos:
-      - file: group-1.jpg
-        caption: "Group outing"
+
 ---
 
 
